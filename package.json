@@ -19,7 +19,7 @@
     "pinia": "^2.2.6",
     "sortablejs": "^1.15.6",
     "vue": "^3.5.13",
-    "vue-i18n": "^11.4.12"
+    "vue-i18n": "^11.4.26"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.9",
